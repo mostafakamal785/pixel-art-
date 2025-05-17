@@ -1,0 +1,113 @@
+/* global rouls */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/*small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* end global rouls */
+body {
+  background-color: aquamarine;
+}
+.papper {
+  background-color: white;
+  position: absolute;
+  width: 500px;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 50%;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+label {
+  display: block;
+  color: rgb(77, 98, 83);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  justify-content: space-between;
+  gap: 20px;
+}
+.opt-warpper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.opt-wrapper span {
+  position: relative;
+  bottom: 3px;
+}
+.btn-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+
+.btn-wrapper button {
+  padding: 10px;
+  background-color: rgb(0, 255, 170);
+  border-radius: 5px;
+  border: none;
+  color: #fff;
+}
+input[type="color"] {
+  height: 45px;
+  width: 70px;
+  cursor: pointer;
+  border-radius: 25%;
+  background-color: transparent;
+  border: none;
+}
+
+/* Add styles for the grid */
+.container {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 15px;
+  height: 15px;
+  border: 1px solid #ddd;
+  background-color: transparent;
+}
